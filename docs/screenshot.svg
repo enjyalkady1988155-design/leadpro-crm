@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="LeadPro CRM — Pilot Kit demo preview">
+<rect width="1200" height="675" fill="#FFF8F0"/>
+<circle cx="1120" cy="40" r="190" fill="#DFE9FD"/>
+<circle cx="60" cy="650" r="150" fill="#DFE9FD"/>
+<rect x="56" y="48" width="14" height="86" rx="7" fill="#1D4ED8"/>
+<text x="92" y="96" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#171310">LeadPro CRM — Pilot Kit</text>
+<text x="94" y="130" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#5C5248">Offline lead pipeline: stages, due follow-ups, stale detection, daily brief</text>
+<rect x="876" y="56" width="268" height="40" rx="20" fill="#171310"/>
+<text x="1010" y="82" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#FFF8F0">Demo — synthetic data</text>
+<rect x="56" y="162" width="1088" height="436" rx="24" fill="#FFFFFF" stroke="#EADBC8" stroke-width="2"/>
+<rect x="88" y="192" width="248" height="104" rx="16" fill="#DFE9FD"/>
+<text x="212" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#1D4ED8">11 → 10</text>
+<text x="212" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">rows after dedupe</text><rect x="356" y="192" width="248" height="104" rx="16" fill="#DFE9FD"/>
+<text x="480" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#1D4ED8">3</text>
+<text x="480" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">follow-ups due / overdue</text><rect x="624" y="192" width="248" height="104" rx="16" fill="#DFE9FD"/>
+<text x="748" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#1D4ED8">2</text>
+<text x="748" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">stale (7+ days silent)</text><rect x="892" y="192" width="220" height="104" rx="16" fill="#DFE9FD"/>
+<text x="1002" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#1D4ED8">1</text>
+<text x="1002" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">opt-out suppressed</text><text x="96" y="348" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#171310">Daily Brief · 2026-12-20 · pipeline: new 2 · contacted 2 · qualified 2 · booked 1 · won 1</text><text x="96" y="392" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#171310">[70] DEMO Sara Example — qualified</text>
+<text x="560" y="392" font-family="Arial, sans-serif" font-size="18" fill="#5C5248">Botox consult · due 2026-12-20</text>
+<text x="1104" y="392" text-anchor="end" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1D4ED8">DUE</text>
+<rect x="96" y="404" width="1008" height="10" rx="5" fill="#F1E4D3"/><rect x="96" y="404" width="705" height="10" rx="5" fill="#1D4ED8"/><text x="96" y="452" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#171310">[65] DEMO Mariam Example — qualified</text>
+<text x="560" y="452" font-family="Arial, sans-serif" font-size="18" fill="#5C5248">PRP · due 2026-12-18 · stale</text>
+<text x="1104" y="452" text-anchor="end" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1D4ED8">OVERDUE</text>
+<rect x="96" y="464" width="1008" height="10" rx="5" fill="#F1E4D3"/><rect x="96" y="464" width="655" height="10" rx="5" fill="#1D4ED8"/><text x="96" y="512" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#171310">[40] DEMO Omar Example — contacted</text>
+<text x="560" y="512" font-family="Arial, sans-serif" font-size="18" fill="#5C5248">Filler · due 2026-12-19 · stale</text>
+<text x="1104" y="512" text-anchor="end" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1D4ED8">OVERDUE</text>
+<rect x="96" y="524" width="1008" height="10" rx="5" fill="#F1E4D3"/><rect x="96" y="524" width="403" height="10" rx="5" fill="#1D4ED8"/><text x="96" y="572" font-family="Arial, sans-serif" font-size="16" fill="#7A6A5C">Opted-out lead never appears above · LeadPro never sends messages — follow-up is manual · tests 16/16</text>
+<text x="56" y="640" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#7A6A5C">Real run: import demo_leads.csv → rows=11 duplicates_merged=1 total=10</text>
+<text x="1144" y="640" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#1D4ED8">Enjy Alkady · AI Operations</text>
+</svg>
