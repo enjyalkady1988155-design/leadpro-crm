@@ -1,0 +1,12 @@
+name,phone,email,source,service_interest,stage,created_date,last_contact_date,next_followup_date,opt_out,notes
+DEMO Sara Example,+971 50 000 0001,sara@example.com,Instagram,Botox consult,qualified,2026-12-10,2026-12-18,2026-12-20,,SYNTHETIC DEMO DATA - not a real person
+DEMO Sara Duplicate,00971500000001,sara@example.com,WhatsApp,,contacted,2026-12-11,2026-12-11,2026-12-19,,SYNTHETIC duplicate row to show dedupe
+DEMO Omar Example,+971500000002,omar@example.com,Google,Filler,contacted,2026-12-05,2026-12-08,2026-12-19,,SYNTHETIC DEMO DATA
+DEMO Layla Example,+971500000003,layla@example.com,Referral,Laser,new,2026-12-19,,,SYNTHETIC DEMO DATA
+DEMO Khalid Example,+971500000004,khalid@example.com,Instagram,Skin booster,booked,2026-12-01,2026-12-17,2026-12-21,,SYNTHETIC DEMO DATA
+DEMO Nour Example,+971500000005,nour@example.com,Walk-in,Facial,won,2026-11-25,2026-12-15,,,SYNTHETIC DEMO DATA
+DEMO Huda Example,+971500000006,huda@example.com,Google,Peeling,lost,2026-11-20,2026-12-01,,,SYNTHETIC DEMO DATA
+DEMO Opted Out Example,+971500000007,optout@example.com,Instagram,Botox,contacted,2026-12-02,2026-12-03,2026-12-18,yes,SYNTHETIC - asked to stop; must never appear in follow-ups
+DEMO Mariam Example,+971500000008,mariam@example.com,WhatsApp,PRP,qualified,2026-12-06,2026-12-06,2026-12-18,,SYNTHETIC DEMO DATA - stale and overdue
+DEMO Youssef Example,,youssef@example.com,Website,Consult,new,2026-12-20,,,SYNTHETIC DEMO DATA - email only
+DEMO Aisha Example,+971500000010,aisha@example.com,Instagram,HydraFacial,contacted,2026-12-15,2026-12-19,2026-12-22,,SYNTHETIC DEMO DATA
